@@ -1,0 +1,22 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box; /*Padding and border will not add on top of any width or height set on an element, 
+                          but be included in the final size.*/
+}
+
+* {
+  margin: 0; /*Resets default margins set by browser.*/
+}
+
+a {
+  text-decoration: none; /*Removes underline on links.*/
+}
+
+img,
+picture,
+svg {
+  max-width: 100%; /*Sets all images to not exceed size of their parent*/
+  display: block; /*Allows for better positioning in layouts and removes space at bottom of inline elements left by 
+                  browser for text descenders.*/
+}
